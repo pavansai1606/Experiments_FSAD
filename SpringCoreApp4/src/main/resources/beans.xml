@@ -1,0 +1,16 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+  
+  <bean id="Emp" class="com.klu.beans.Employee">
+  <constructor-arg name="eId" value="2400030169"></constructor-arg>
+  <constructor-arg name="eName" value="hari"></constructor-arg>
+  <constructor-arg name="desig" value="Developer"></constructor-arg>
+  <constructor-arg name="sal" value="500000"></constructor-arg>
+  <constructor-arg name="deptm" ref="dept"></constructor-arg>
+  </bean>
+  <bean id="dept" class="com.klu.beans.Department">
+  <constructor-arg name="deptId" value="5001"></constructor-arg>
+  <constructor-arg name="deptName" value="cse"></constructor-arg>
+  </bean>
+ </beans>

@@ -1,0 +1,23 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+  <!--configue student bean-->
+  <bean id="st" class="com.klu.beans.Student">
+      <property name="sid" value="240003">
+      </property>
+      <property name="sname" value="pavan"></property>
+      <property name="email" value="pavan@gmail.com"></property>
+      <property name="course" ref="c"></property>
+      <property name="address" ref="a"></property>
+  </bean>
+  <bean id="c" class="com.klu.beans.Course">
+  <property name="cid" value="24AD0001"></property>
+  <property name="cname" value="AIML"></property>
+  
+  </bean>
+  <bean id="a" class="com.klu.beans.City">
+  <property name="ctname" value="Khammam"></property>
+  <property name="street" value="Sriramnager"></property>
+  <property name="state" value="telengana"></property>
+  </bean>
+  </beans>

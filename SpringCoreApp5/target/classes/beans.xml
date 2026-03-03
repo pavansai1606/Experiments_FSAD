@@ -1,0 +1,24 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context
+        http://www.springframework.org/schema/context/spring-context.xsd">
+ <!--Enable  annotation Configuration-->
+ <context:annotation-config></context:annotation-config> 
+ <!--Configure Engine class-->
+ <bean id="En" class="com.klu.beans.Engine"></bean>
+ <bean id="C" class="com.klu.beans.Car"></bean>
+ <!--congigure Product class-->
+ <bean id="p" class="com.klu.beans.Product">
+ <constructor-arg name="pid" value="876546"></constructor-arg>
+ <constructor-arg name="pname" value="Apple"></constructor-arg>
+ <constructor-arg name="price" value="200"></constructor-arg>
+ </bean> 
+ <bean id="c" class="com.klu.beans.Customer">
+ <property name="cid" value="87567"></property>
+ <property name="cname" value="hari"></property>
+ </bean>
+ </beans>
