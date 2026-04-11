@@ -1,0 +1,13 @@
+package com.klu;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SpringBootJpaDemoApplication {
+https://452025860689.signin.aws.amazon.com/console
+	public static void main(String[] args) {
+		SpringApplication.run(SpringBootJpaDemoApplication.class, args);
+	}
+
+}

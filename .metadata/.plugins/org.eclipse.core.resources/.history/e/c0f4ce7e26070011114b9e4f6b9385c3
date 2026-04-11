@@ -1,0 +1,5 @@
+package com.klu.service;
+
+public interface EmployeeService {
+	//store Employee details in the database
+}

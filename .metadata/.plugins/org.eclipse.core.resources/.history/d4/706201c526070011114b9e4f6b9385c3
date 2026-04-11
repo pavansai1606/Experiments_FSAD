@@ -1,0 +1,9 @@
+package com.klu.service;
+
+public interface EmployeeService {
+	//store Employee details in the database
+	//Retrieving all the employee details
+	//retriving the specific employee with id
+	//update the employee values with id
+	//delete the employee details from db
+}

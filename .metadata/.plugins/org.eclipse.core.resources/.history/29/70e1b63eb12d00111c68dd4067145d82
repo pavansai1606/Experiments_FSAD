@@ -1,0 +1,18 @@
+package com.klu.config;
+
+import java.security.Key;
+
+import org.springframework.stereotype.Component;
+
+import io.jsonwebtoken.security.Keys;
+
+@Component
+public class JwtUtil {
+	private final String SECRET="ghjklmnzyuihojhfgdfxgcghvjvxbnmnbcvfghj";
+	public Key getSignKey() {
+		return Keys.hmacShaKeyFor(SECRET.getBytes());
+	}
+	public String generateToken(String username) {
+		return Jwts.
+	}
+}

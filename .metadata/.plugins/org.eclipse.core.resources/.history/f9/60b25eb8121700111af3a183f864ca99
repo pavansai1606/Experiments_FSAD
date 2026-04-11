@@ -1,0 +1,11 @@
+package com.klu.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+
+import com.klu.model.Admin;
+
+public interface AdminRepo extends JpaRepository<Admin, Long> {
+	@Query("select a form Admin a where a.em")
+	public Admin findByEmail(String email);
+}

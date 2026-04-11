@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<req ver="2">
+ <tlm>
+  <src>
+   <desc>
+    <mach>
+     <os>
+      <arg nm="vermaj" val="10"/>
+      <arg nm="vermin" val="0"/>
+      <arg nm="verbld" val="22635"/>
+      <arg nm="vercsdbld" val="5305"/>
+      <arg nm="verqfe" val="5305"/>
+      <arg nm="csdbld" val="5305"/>
+      <arg nm="versp" val=""/>
+      <arg nm="arch" val="9"/>
+      <arg nm="lcid" val="2057"/>
+      <arg nm="geoid" val="242"/>
+      <arg nm="sku" val="101"/>
+      <arg nm="domain" val="0"/>
+      <arg nm="portos" val="0"/>
+      <arg nm="ram" val="6032"/>
+      <arg nm="svolsz" val="193"/>
+      <arg nm="wimbt" val="0"/>
+      <arg nm="blddt" val="220506"/>
+      <arg nm="bldtm" val="1250"/>
+      <arg nm="bldbrch" val="ni_release"/>
+      <arg nm="os" val="Windows"/>
+      <arg nm="osver" val="10.0.22621.5305.amd64fre.ni_release.220506-1250"/>
+      <arg nm="buildflightid" val="62DB365D-E438-4827-A79E-33C1FEE1CCB4.1"/>
+      <arg nm="expid" val="NG:1E3335,DC:40C53C59,DC:40C82A27,DC:40F04221,DC:40F48CC8,DC:40F7AF5"/>
+      <arg nm="edition" val="Core"/>
+     </os>
+     <hw>
+      <arg nm="form" val="2"/>
+      <arg nm="arch" val="9"/>
+      <arg nm="deviceclass" val="Windows.Desktop"/>
+      <arg nm="sysmfg" val="HP"/>
+      <arg nm="syspro" val="HP Pavilion x360 Convertible"/>
+      <arg nm="bv" val="F.15"/>
+      <arg nm="ram" val="6144"/>
+      <arg nm="proccnt" val="4"/>
+      <arg nm="proclsp" val="2400"/>
+      <arg nm="wscpusc" val="0"/>
+      <arg nm="wsdsksc" val="0"/>
+      <arg nm="wscpudn" val="Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz"/>
+      <arg nm="wsdgsc" val="0"/>
+      <arg nm="aoac" val="0"/>
+      <arg nm="bssku" val="W2M13UA#ABA"/>
+      <arg nm="chid" val="{e77b8961-a329-512e-8088-6994ca13bbc8}"/>
+      <arg nm="sdksz" val="931"/>
+     </hw>
+     <ctrl>
+      <arg nm="tm" val="134167526506971060"/>
+      <arg nm="mid" val="0CFFCD90-76AD-4D60-8EAE-0B4D4338C11E"/>
+      <arg nm="sample" val="20959514"/>
+      <arg nm="msft" val="0"/>
+      <arg nm="test" val="0"/>
+      <arg nm="scf" val="0"/>
+      <arg nm="commercialid" val=""/>
+      <arg nm="telemetry" val="Optional"/>
+     </ctrl>
+    </mach>
+   </desc>
+  </src>
+  <reqs>
+   <req key="1">
+    <namespace svc="watson" ptr="generic" gp="generic" app="msedgewebview2.exe">
+     <arg nm="p1" val="msedgewebview2.exe"/>
+     <arg nm="p2" val="146.0.3856.20"/>
+     <arg nm="p3" val="gpu-process"/>
+     <arg nm="p4" val="03DAD6C45105E0796EBF25162BFDCC097BB147BA"/>
+     <arg nm="p5" val="7d81"/>
+    </namespace>
+    <ctrl>
+     <arg nm="reportid" val="bafbd8cc-9bd2-41a4-b8e6-5c6c0b6c97ca"/>
+     <arg nm="procmeta.Channel" val="beta"/>
+     <arg nm="procmeta.MetricsClientId" val="6369c4e5-4c60-4a53-9563-70d42b45e05e"/>
+     <arg nm="procmeta.MetricsClientIdHash" val="-2514905342742921"/>
+     <arg nm="procmeta.MetricsSessionId" val="63"/>
+     <arg nm="procmeta.OfficialBuild" val="1"/>
+     <arg nm="procmeta.RuntimeVariationsSeedETag" val="&quot;lBtmW2fa3wRv5K31713tY6qdnznWAUlAtIUehZUzNRc=&quot;"/>
+     <arg nm="procmeta.TPI" val="1"/>
+     <arg nm="procmeta.UXConfigCorrelationId" val=""/>
+     <arg nm="procmeta.VariationsSeedETag" val="&quot;x6ssoEEr7QYMxS/M8JzXwFo6QDoFyv3CrR20HyX+FQU=&quot;"/>
+     <arg nm="procmeta.WV" val="SpringToolsForEclipse.exe"/>
+     <arg nm="procmeta.is_cp" val="0"/>
+    </ctrl>
+    <cmd nm="event">
+     <arg nm="eventtype" val="crashpad_hang"/>
+     <arg nm="cat" val="generic"/>
+     <arg nm="p1" val="msedgewebview2.exe"/>
+     <arg nm="p2" val="146.0.3856.20"/>
+     <arg nm="p3" val="gpu-process"/>
+     <arg nm="p4" val="03DAD6C45105E0796EBF25162BFDCC097BB147BA"/>
+     <arg nm="p5" val="7d81"/>
+     <arg nm="appsessionguid" val="00003250-0001-00cc-212e-d51ba7a8dc01"/>
+    </cmd>
+   </req>
+  </reqs>
+ </tlm>
+</req>

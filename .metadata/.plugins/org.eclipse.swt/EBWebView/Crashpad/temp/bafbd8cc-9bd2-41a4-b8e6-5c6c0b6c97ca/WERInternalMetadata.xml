@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<WERReportMetadata>
+ <OSVersionInformation>
+  <WindowsNTVersion>10.0</WindowsNTVersion>
+  <Build>22635</Build>
+  <Product>(0x65): Windows 10 Home</Product>
+  <Edition>Core</Edition>
+  <BuildString>22621.5305.amd64fre.ni_release.220506-1250</BuildString>
+  <Revision>5305</Revision>
+  <Flavor>Multiprocessor Free</Flavor>
+  <Architecture>X64</Architecture>
+  <LCID>2057</LCID>
+ </OSVersionInformation>
+ <ProcessInformation>
+  <Pid>12880</Pid>
+  <ImageName>msedgewebview2.exe</ImageName>
+  <CmdLineSignature></CmdLineSignature>
+  <Uptime></Uptime>
+  <Wow64></Wow64>
+  <IptEnabled>0</IptEnabled>
+ </ProcessInformation>
+ <ProcessMetadata>
+  <Channel>beta</Channel>
+  <MetricsClientId>6369c4e5-4c60-4a53-9563-70d42b45e05e</MetricsClientId>
+  <MetricsClientIdHash>-2514905342742921</MetricsClientIdHash>
+  <MetricsSessionId>63</MetricsSessionId>
+  <OfficialBuild>1</OfficialBuild>
+  <RuntimeVariationsSeedETag>&amp;quot;lBtmW2fa3wRv5K31713tY6qdnznWAUlAtIUehZUzNRc=&amp;quot;</RuntimeVariationsSeedETag>
+  <TPI>1</TPI>
+  <UXConfigCorrelationId></UXConfigCorrelationId>
+  <VariationsSeedETag>&amp;quot;x6ssoEEr7QYMxS/M8JzXwFo6QDoFyv3CrR20HyX+FQU=&amp;quot;</VariationsSeedETag>
+  <WV>SpringToolsForEclipse.exe</WV>
+  <is_cp>0</is_cp>
+ </ProcessMetadata>
+ <ProblemSignatures>
+  <EventType>crashpad_hang</EventType>
+  <Parameter0>msedgewebview2.exe</Parameter0>
+  <Parameter1>146.0.3856.20</Parameter1>
+  <Parameter2>gpu-process</Parameter2>
+  <Parameter3>03DAD6C45105E0796EBF25162BFDCC097BB147BA</Parameter3>
+  <Parameter4>7d81</Parameter4>
+ </ProblemSignatures>
+ <SystemInformation>
+  <MID>0CFFCD90-76AD-4D60-8EAE-0B4D4338C11E</MID>
+  <SystemManufacturer>HP</SystemManufacturer>
+  <SystemProductName>HP Pavilion x360 Convertible</SystemProductName>
+  <BIOSVersion>F.15</BIOSVersion>
+ </SystemInformation>
+ <ReportInformation>
+  <Guid>bafbd8cc-9bd2-41a4-b8e6-5c6c0b6c97ca</Guid>
+  <CreationTime>2026-02-28T11:44:38Z</CreationTime>
+ </ReportInformation>
+</WERReportMetadata>
