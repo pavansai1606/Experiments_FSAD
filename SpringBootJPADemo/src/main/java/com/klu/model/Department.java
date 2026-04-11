@@ -2,8 +2,11 @@ package com.klu.model;
 
 import java.util.List;
 
+<<<<<<< HEAD
 import com.fasterxml.jackson.annotation.JsonIgnore;
 
+=======
+>>>>>>> 84d8747e52e5aee52d7d3133b1066ff33ab0deaf
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
@@ -25,6 +28,9 @@ public class Department {
 	
 	//one dept=many emp's
 	@OneToMany(mappedBy ="dept",cascade = CascadeType.ALL,fetch = FetchType.LAZY)
+<<<<<<< HEAD
 	@JsonIgnore
+=======
+>>>>>>> 84d8747e52e5aee52d7d3133b1066ff33ab0deaf
 	private List<Employee> employees;
 }
